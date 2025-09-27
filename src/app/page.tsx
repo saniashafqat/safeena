@@ -1,31 +1,41 @@
-import Image from 'next/image'
-
-
 export default function Home() {
-return (
-<main className="min-h-screen flex items-center justify-center bg-gray-50 p-6">
-<section className="max-w-4xl w-full bg-white rounded-2xl shadow-md p-6 flex flex-col md:flex-row items-center gap-6">
-{/* Left: image */}
-<div className="relative w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden flex-shrink-0 shadow-xl">
-{/* Put your image in the public folder as /profile.jpg */}
-<Image
-src="/sania pic.jpg"
-alt="Profile"
-fill
-sizes="(max-width: 768px) 160px, 224px"
-className="object-cover"
-/>
-</div>
+  return (
+    <div className="min-h-screen flex flex-col">
+      {/* Navigation Bar */}
+      <nav className="w-full flex items-center justify-between bg-blue-600 text-white p-4 shadow relative">
+        {/* Left Side - Image */}
+        <img
+          src="/sania pic.jpg"
+          alt="Sania Shafqat"
+          className="w-12 h-12 rounded-full object-cover"
+        />
 
+        {/* Center - Name */}
+        <h1 className="text-xl font-bold absolute left-1/2 transform -translate-x-1/2">
+          Sania Shafqat
+        </h1>
+      </nav>
 
-{/* Right: name and about */}
-<div className="flex-1 text-center md:text-left">
-<h1 className="text-2xl md:text-5xl font-bold">Sania Shafqat</h1>
-<p className="mt-3 text-blue-600 text-base md:text-lg">I am an AI developer with a passion for building intelligent systems and innovative digital solutions.
-I enjoy working with machine learning models, natural language processing, and modern web technologies.
-My goal is to create impactful applications that make technology more useful and accessible for everyone..</p>
-</div>
-</section>
-</main>
-)
+      {/* Main Content */}
+      <main className="flex flex-col items-center justify-center flex-grow text-center px-4">
+        <h2 className="text-2xl font-semibold mt-6">About Me</h2>
+        <p className="mt-4 max-w-2xl text-gray-700 leading-relaxed">
+          I am an <span className="font-semibold">AI Developer</span> passionate 
+          about creating smart solutions using Artificial Intelligence and 
+          Machine Learning. My focus is on building applications that solve 
+          real-world problems and bring innovation to everyday life.  
+        </p>
+        <p className="mt-4 max-w-2xl text-gray-700 leading-relaxed">
+          I enjoy working with modern technologies, experimenting with neural 
+          networks, and exploring how AI can transform industries like healthcare, 
+          finance, and education. Along with coding, I am also interested in 
+          continuous learning, research, and sharing knowledge with others.
+        </p>
+        <p className="mt-4 max-w-2xl text-gray-700 leading-relaxed">
+          My goal is to contribute to the future of AI by developing intelligent, 
+          scalable, and impactful projects that can make a difference.
+        </p>
+      </main>
+    </div>
+  );
 }
